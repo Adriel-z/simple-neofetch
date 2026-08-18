@@ -1,0 +1,16 @@
+# 编译产物
+simple-neofetch
+*.o
+build/
+
+# 导出文档
+simple-neofetch-*.txt
+simple-neofetch-*.csv
+simple-neofetch-*.html
+simple-neofetch-*.pdf
+
+# 编辑器/系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
